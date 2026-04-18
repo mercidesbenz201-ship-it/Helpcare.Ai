@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Helplytics AI – Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      display: flex;
+      justify-content: center;
+      padding: 40px 15px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      background: white;
+      border-radius: 22px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.18);
+      overflow: hidden;
+    }
+
+    /* Header */
+    .header {
+      background: #111827;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .header h2 {
+      margin: 0;
+      color: #60a5fa;
+    }
+
+    .header p {
+      margin-top: 6px;
+      color: #9ca3af;
+      font-size: 14px;
+    }
+
+    /* Profile Section */
+    .profile {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 30px;
+      gap: 20px;
+      align-items: center;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #2563eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .info h3 {
+      margin: 0;
+    }
+
+    .info p {
+      margin: 4px 0;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    .trust {
+      margin-left: auto;
+      text-align: center;
+    }
+
+    .trust-score {
+      font-size: 28px;
+      font-weight: bold;
+      color: #10b981;
+    }
+
+    /* Sections */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      padding: 30px;
+    }
+
+    .card {
+      background: #f9fafb;
+      padding: 18px;
+      border-radius: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+    }
+
+    .card h4 {
+      margin-bottom: 10px;
+      color: #2563eb;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 20px;
+      background: #e0e7ff;
+      color: #1d4ed8;
+      font-size: 12px;
+      margin: 3px;
+    }
+
+    .badge.gold {
+      background: #fef3c7;
+      color: #b45309;
+    }
+
+    .badge.green {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+        
+  <!-- Header -->
+  <div class="header">
+    <h2>User Profile</h2>
+    <p>Track your skills, contributions & trust</p>
+  </div>
+<button><a href="dashboard.html"><==Back</a></button>
+  <!-- Profile Info -->
+  <div class="profile">
+    <div class="avatar">U</div>
+
+    <div class="info">
+      <h3>User Name</h3>
+      <p>Web Developer • AI Enthusiast</p>
+      <p>📍 Karachi, Pakistan</p>
+    </div>
+
+    <div class="trust">
+      <div class="trust-score">85</div>
+      <p>Trust Score</p>
+    </div>
+  </div>
+
+  <!-- Grid Sections -->
+  <div class="grid">
+
+    <div class="card">
+      <h4>Skills</h4>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Python</span>
+      <span class="badge">HTML</span>
+      <span class="badge">CSS</span>
+    </div>
+
+    <div class="card">
+      <h4>Contributions</h4>
+      <p>✔ Helped 12 students</p>
+      <p>✔ Solved 8 requests</p>
+      <p>✔ 5 active discussions</p>
+    </div>
+
+    <div class="card">
+      <h4>Badges</h4>
+      <span class="badge gold">Top Helper</span>
+      <span class="badge green">Active Member</span>
+      <span class="badge">Fast Responder</span>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

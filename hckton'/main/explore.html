@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Helplytics AI – Explore Requests</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 40px 15px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      background: white;
+      border-radius: 22px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.18);
+      padding: 30px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header h2 {
+      color: #2563eb;
+      margin-bottom: 5px;
+    }
+
+    .header p {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    /* Filters */
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 25px 0;
+    }
+
+    select, input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      outline: none;
+    }
+
+    select:focus, input:focus {
+      border-color: #2563eb;
+    }
+
+    /* Request Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #f9fafb;
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .title {
+      font-weight: bold;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+
+    .desc {
+      font-size: 13px;
+      color: #6b7280;
+      margin-bottom: 10px;
+    }
+
+    .tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 20px;
+      background: #e0e7ff;
+      color: #1d4ed8;
+    }
+
+    .urgent {
+      background: #fee2e2;
+      color: #b91c1c;
+    }
+
+    /* Button */
+    .btn {
+      margin-top: 10px;
+      display: inline-block;
+      padding: 8px 12px;
+      background: #2563eb;
+      color: white;
+      border-radius: 10px;
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    /* AI Insight */
+    .ai-box {
+      margin-top: 25px;
+      background: #eef2ff;
+      border-left: 5px solid #2563eb;
+      padding: 15px;
+      border-radius: 14px;
+      font-size: 14px;
+    }
+    .btn-back{
+      box-sizing: border-box;
+      background: blue;
+    }
+    .btn-back a{
+            text-decoration: none;
+      color: black;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+    <button class="btn-back"><a href="dashboard.html"><== back</a></button>
+  <!-- Header -->
+  <div class="header">
+    <h2>Explore Help Requests</h2>
+    <p>Find people who need help and contribute your skills</p>
+  </div>
+
+  <!-- Filters -->
+  <div class="filters">
+    <input type="text" placeholder="Search requests...">
+    <select>
+      <option>All Categories</option>
+      <option>Programming</option>
+      <option>Math</option>
+      <option>Science</option>
+    </select>
+    <select>
+      <option>Urgency</option>
+      <option>High</option>
+      <option>Medium</option>
+      <option>Low</option>
+    </select>
+    <select>
+      <option>Location</option>
+      <option>Remote</option>
+      <option>Local</option>
+    </select>
+  </div>
+
+  <!-- AI Insight -->
+  <div class="ai-box">
+    🤖 AI Insight: Most active requests are in <strong>Programming</strong> and <strong>High Urgency</strong> category.
+  </div>
+
+  <!-- Requests Grid -->
+  <div class="grid">
+
+    <div class="card">
+      <div class="title">JavaScript Loops Help Needed</div>
+      <div class="desc">I am struggling with nested loops and arrays in JS.</div>
+      <div class="tags">
+        <span class="tag">Programming</span>
+        <span class="tag urgent">High</span>
+      </div>
+      <a href="#" class="btn">Help This</a>
+    </div>
+
+    <div class="card">
+      <div class="title">Math Algebra Problem</div>
+      <div class="desc">Need help solving quadratic equations step by step.</div>
+      <div class="tags">
+        <span class="tag">Math</span>
+        <span class="tag">Medium</span>
+      </div>
+      <a href="#" class="btn">Help This</a>
+    </div>
+
+    <div class="card">
+      <div class="title">Python Beginner Guidance</div>
+      <div class="desc">Looking for basics of Python and practice exercises.</div>
+      <div class="tags">
+        <span class="tag">Programming</span>
+        <span class="tag">Low</span>
+      </div>
+      <a href="#" class="btn">Help This</a>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

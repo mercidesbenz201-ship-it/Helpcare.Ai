@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Helplytics AI – Create Request</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .request-container {
+      background: white;
+      width: 100%;
+      max-width: 540px;
+      padding: 40px;
+      border-radius: 22px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.18);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .header h2 { color: #2563eb; margin-bottom: 6px; }
+    .header p { color: #6b7280; font-size: 14px; }
+
+    label {
+      display: block;
+      margin-top: 16px;
+      margin-bottom: 6px;
+      font-size: 14px;
+      color: #374151;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      outline: none;
+    }
+
+    textarea { resize: none; height: 120px; }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #2563eb;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .ai-tip {
+      margin-top: 20px;
+      background: #eef2ff;
+      border-left: 5px solid #2563eb;
+      padding: 16px;
+      border-radius: 14px;
+      font-size: 14px;
+    }
+
+    .btn {
+      width: 100%;
+      margin-top: 25px;
+      padding: 15px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 14px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .success {
+      display: none;
+      text-align: center;
+      color: #10b981;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    .btn-back{
+      box-sizing: border-box;
+      background: blue;
+    }
+    .btn-back a{
+            text-decoration: none;
+      color: black;
+    }
+
+
+  </style>
+</head>
+<body>
+
+    
+<div class="request-container">
+    <button class="btn-back"><a href="dashboard.html"><==back</a></button>
+  <div class="header">
+    <h2>Create Help Request</h2>
+    <p>Describe your problem and get help from the community</p>
+  </div>
+
+  <label>Request Title</label>
+  <input type="text" placeholder="e.g. Need help with JavaScript loops">
+
+  <label>Description</label>
+  <textarea placeholder="Explain your problem clearly..."></textarea>
+
+  <div class="row">
+    <div>
+      <label>Category</label>
+      <select>
+        <option>Programming</option>
+        <option>Math</option>
+        <option>Science</option>
+      </select>
+    </div>
+    <div>
+      <label>Urgency</label>
+      <select>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+    </div>
+  </div>
+
+  <label>Required Skills</label>
+  <input type="text" placeholder="JavaScript, Logic">
+
+  <div class="ai-tip">
+    🤖 <strong>AI Tip:</strong> Clear titles and detailed descriptions get faster responses.
+  </div>
+
+  <button class="btn" onclick="submitRequest()">Submit Request</button>
+
+  <div class="success" id="successMsg">✅ Request submitted successfully!</div>
+
+</div>
+
+<script>
+  function submitRequest() {
+    document.getElementById('successMsg').style.display = 'block';
+    setTimeout(() => {
+      window.location.href = 'dashboard.html';
+    }, 2000);
+  }
+</script>
+
+</body>
+</html>

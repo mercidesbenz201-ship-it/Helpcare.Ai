@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Helplytics AI – Authentication</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .auth-container {
+      background: white;
+      width: 100%;
+      max-width: 420px;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .auth-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .auth-header h2 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .auth-header p {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    label {
+      font-size: 14px;
+      color: #374151;
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 6px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: #2563eb;
+    }
+
+    .roles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .role {
+      border: 1px solid #d1d5db;
+      padding: 10px;
+      text-align: center;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .role.active {
+      background: #2563eb;
+      color: white;
+      border-color: #2563eb;
+    }
+
+    .btn {
+      width: 100%;
+      margin-top: 25px;
+      padding: 14px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .toggle {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .toggle span {
+      color: #2563eb;
+      cursor: pointer;
+      font-weight: bold;
+    }
+        .btn-back{
+      box-sizing: border-box;
+      background: blue;
+    }
+    .btn-back a{
+            text-decoration: none;
+      color: black;
+    }
+
+  </style>
+</head>
+<body>
+
+    <button class="btn-back"><a href="/main/index.html"><==back</a></button>
+<div class="auth-container">
+
+  <div class="auth-header">
+    <h2>Helplytics AI</h2>
+    <p>Login or create your account</p>
+  </div>
+
+  <label>Email</label>
+  <input type="email" placeholder="you@example.com">
+
+  <label>Password</label>
+  <input type="password" placeholder="••••••••">
+
+  <label>Select Role</label>
+  <div class="roles">
+    <div class="role active" onclick="selectRole(this)">Need Help</div>
+    <div class="role" onclick="selectRole(this)">Can Help</div>
+    <div class="role" onclick="selectRole(this)">Both</div>
+  </div>
+
+  <button class="btn" onclick="goNext()"><a href="../dashboard.html">Continue</a></button>
+
+  <div class="toggle">
+    New user? <span><a href="signup.html">Sign up</a></span>
+  </div>
+
+</div>
+
+<script>
+  function selectRole(el) {
+    document.querySelectorAll('.role').forEach(r => r.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  function goNext() {
+    window.location.href = 'onboarding.html';
+  }
+</script>
+
+</body>
+</html>

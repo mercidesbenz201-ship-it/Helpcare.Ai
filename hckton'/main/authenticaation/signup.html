@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Helplytics AI – Sign Up</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .auth-container {
+      background: white;
+      width: 100%;
+      max-width: 460px;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+    }
+
+    .auth-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .auth-header h2 {
+      color: #2563eb;
+      margin-bottom: 8px;
+    }
+
+    .auth-header p {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    label {
+      display: block;
+      margin-top: 14px;
+      margin-bottom: 6px;
+      font-size: 14px;
+      color: #374151;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #2563eb;
+    }
+
+    .roles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .role {
+      border: 1px solid #d1d5db;
+      padding: 12px 8px;
+      text-align: center;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 13px;
+      transition: 0.2s;
+    }
+
+    .role.active {
+      background: #2563eb;
+      color: white;
+      border-color: #2563eb;
+    }
+
+    .btn {
+      width: 100%;
+      margin-top: 25px;
+      padding: 14px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .footer-text span {
+      color: #2563eb;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+       .btn-back{
+      box-sizing: border-box;
+      background: blue;
+    }
+    .btn-back a{
+            text-decoration: none;
+      color: black;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="auth-container">
+
+    <button class="btn-back"><a href="/main/dashboard.html"><==Back</a></button>
+
+  <div class="auth-header">
+    <h2>Create Account</h2>
+    <p>Join the Helplytics AI community</p>
+  </div>
+
+  <label>Full Name</label>
+  <input type="text" placeholder="Your name">
+
+  <label>Email</label>
+  <input type="email" placeholder="you@example.com">
+
+  <label>Password</label>
+  <input type="password" placeholder="••••••••">
+
+  <label>Select Your Role</label>
+  <div class="roles">
+    <div class="role active" onclick="selectRole(this)">Need Help</div>
+    <div class="role" onclick="selectRole(this)">Can Help</div>
+    <div class="role" onclick="selectRole(this)">Both</div>
+  </div>
+
+  <button class="btn"><a href="../dashboard.html">Create Account</a></button>
+
+  <div class="footer-text">
+    Already have an account? <span onclick="goLogin()"><a href="login.html">Login</a></span>
+  </div>
+
+</div>
+
+
+
+</body>
+</html>

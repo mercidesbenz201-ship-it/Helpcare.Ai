@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Helplytics AI – Onboarding</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .onboard-container {
+      background: white;
+      width: 100%;
+      max-width: 520px;
+      padding: 40px;
+      border-radius: 22px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.18);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .header h2 { color: #2563eb; margin-bottom: 6px; }
+    .header p { color: #6b7280; font-size: 14px; }
+
+    .progress {
+      height: 8px;
+      background: #e5e7eb;
+      border-radius: 10px;
+      margin: 25px 0;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      width: 60%;
+      height: 100%;
+      background: #2563eb;
+    }
+
+    label {
+      display: block;
+      margin-top: 14px;
+      margin-bottom: 6px;
+      font-size: 14px;
+      color: #374151;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      outline: none;
+    }
+
+    input:focus { border-color: #2563eb; }
+
+    .ai-box {
+      margin-top: 25px;
+      background: #eef2ff;
+      border-left: 5px solid #2563eb;
+      padding: 18px;
+      border-radius: 14px;
+    }
+
+    .ai-box h4 { margin-bottom: 10px; color: #2563eb; }
+    .ai-box p { font-size: 14px; margin: 5px 0; }
+
+    .btn {
+      width: 100%;
+      margin-top: 25px;
+      padding: 15px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 14px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="onboard-container">
+
+    
+    <button class="btn-back"><a href="/main/index.html"><==Back</a></button>
+    
+  <div class="header">
+    <h2>Complete Your Profile</h2>
+    <p>Help us personalize your experience</p>
+  </div>
+
+  <div class="progress">
+    <div class="progress-bar"></div>
+  </div>
+
+  <label>Full Name</label>
+  <input type="text" placeholder="Your name">
+
+  <label>Skills</label>
+  <input type="text" placeholder="Web Dev, Python, Math">
+
+  <label>Interests</label>
+  <input type="text" placeholder="AI, Startups, Design">
+
+  <label>Location</label>
+  <input type="text" placeholder="City, Country">
+
+  <div class="ai-box" id="aiBox" style="display:none;">
+    <h4>🤖 AI Suggestions</h4>
+    <p>✔ You can help with <strong>Web Development</strong></p>
+    <p>✔ You may need help in <strong>AI Basics</strong></p>
+  </div>
+
+  <button class="btn" onclick="showAI()">Get AI Suggestions</button>
+
+</div>
+
+<script>
+  function showAI() {
+    document.getElementById('aiBox').style.display = 'block';
+    setTimeout(() => {
+      window.location.href = 'dashboard.html';
+    }, 2000);
+  }
+</script>
+
+</body>
+</html>

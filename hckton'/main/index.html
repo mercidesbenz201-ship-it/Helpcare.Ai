@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Helplytics AI – Community Support Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { margin: 0; background: #f3f4f6; color: #111827; }
+
+
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #111827;
+      color: white;
+    }
+    .navbar h2 { color: #60a5fa; }
+    .navbar a { color: #d1d5db; margin-left: 20px; text-decoration: none; }
+
+    
+    /* Hero */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 40px;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: white;
+    }
+    .hero-text { max-width: 600px; }
+    .hero-text h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero-text p { font-size: 1.2rem; margin-bottom: 30px; }
+    .hero-btn {
+      padding: 14px 26px;
+      background: white;
+      color: #2563eb;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero-box {
+      background: rgba(255,255,255,0.15);
+      padding: 30px;
+      border-radius: 20px;
+      margin-top: 20px;
+    }
+    
+
+    /* Sections */
+    section { padding: 70px 40px; }
+    .title { text-align: center; font-size: 2.4rem; margin-bottom: 40px; }
+
+    .features, .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-6px); }
+    .card h3 { color: #2563eb; margin-bottom: 12px; }
+
+    .stats .card { text-align: center; font-size: 1.2rem; }
+
+    /* CTA */
+    .cta {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 70px 40px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      background: #2563eb;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #020617;
+      color: #9ca3af;
+      text-align: center;
+      padding: 30px;
+    }
+
+    @media(max-width: 768px) {
+      .hero { flex-direction: column; text-align: center; }
+      .hero-text h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  
+<!-- Navbar -->
+<div class="navbar">
+  <h2>Helplytics AI</h2>
+  <div>
+    <a href="#features">Features</a>
+    <a href="#stats">Community</a>
+    <a href="auth.html">Login</a>
+  </div>
+</div>
+
+    <div class="container">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Smart Community Support for Faster Learning</h1>
+    <p>Helplytics AI connects students with skilled helpers using intelligent matching and insights.</p>
+    <a href="authenticaation/signup.html" class="hero-btn">Get Started</a>
+  </div>
+
+  <div class="hero-box">
+    <p>🤖 AI Skill Matching</p>
+    <p>📊 Contribution Tracking</p>
+    <p>🤝 Strong Community</p>
+  </div>
+</section>
+
+<!-- Features -->
+<section id="features">
+  <h2 class="title">Why Helplytics AI?</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Ask for Help</h3>
+      <p>Post questions and get quick support from the community.</p>
+    </div>
+    <div class="card">
+      <h3>Offer Help</h3>
+      <p>Share skills, build reputation, and help others grow.</p>
+    </div>
+    <div class="card">
+      <h3>AI Insights</h3>
+      <p>Smart recommendations to improve learning and contribution.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section id="stats">
+  <h2 class="title">Community Impact</h2>
+  <div class="stats">
+    <div class="card">👥 1,200+ Members</div>
+    <div class="card">🤝 3,500+ Helps Given</div>
+    <div class="card">⭐ 92% Satisfaction</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Join the Helplytics AI Community</h2>
+  <p>Learn faster. Hel</p>
+
+</section>
+</body>
+</html>
